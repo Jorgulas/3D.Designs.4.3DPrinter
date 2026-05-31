@@ -1,0 +1,16 @@
+
+# Ficheiros da 1ª tentativa:
+
+	SPLineFormato.xcf 		- Ficheiro com SP-Line e primeira profundidade de origem da 1ª tentativa;
+	DepthRender.xcf 		- Ficheiro originado do PNGRender com profundidade gerida e pepinos icónicos do GIMP;
+	DepthRender.png 		- Ficheiro gerado a partir do DepthRender.xcf;
+	Alicate.scad			- Ficheiro OpenSCAD com ajustes necessários ao funcionamento do primeiro;
+	Alicate.stl			- Ficheiro renderizado do ficheiro SCAD supramencionado.
+
+# Ficheiros da 2ª tentativa:
+
+	AlicateDeCabos.scad		- Ficheiro com alicate final;
+	AlicateDeCabos.stl		- Ficheiro renderizado do ficheiro SCAD supramencionado;
+  	CE3V3KE_AlicateDeCabos.gcode	- Ficheiro com linguagem interpretável pela Impressora 3D do ficheiro STL supramencionado.
+	
+	
